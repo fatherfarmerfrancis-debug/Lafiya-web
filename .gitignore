@@ -50,7 +50,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
 !.env.example
 !.env.test
 
@@ -87,7 +86,6 @@ sbom.json
 
 # editor directories and files
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -104,3 +102,4 @@ ehthumbs.db
 
 # compliance bundles (generated on demand, not committed — only evidence records are committed)
 /compliance-bundles/
+config.bat
